@@ -1,1 +1,1 @@
-I hope you enjoy looking at our website! Maybe one day you'll join! We hope you will! After all, we always need help every day!
+I hope you enjoy looking at our website! Maybe one day you'll join! We hope you will! After all, we always need help every day! So, it wouldn't be a surprise we'd say yes!
