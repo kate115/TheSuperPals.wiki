@@ -7,4 +7,5 @@ Welcome to the Super Wiki! On this website, we will talk about a "half-company" 
 * Tools we Use
 * Projects
 * How we Divide our Team
+* Who is in our Team
 * Our Emails
